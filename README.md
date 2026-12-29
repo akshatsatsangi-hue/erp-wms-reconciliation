@@ -50,7 +50,7 @@ The example has six unique keys, two matches and four exceptions. Report files a
 
 ## Tests and limitations
 
-Verified locally on Python 3.12.16: **6/6 tests passed** on 29 December 2026. The example CLI produced the expected six-key report (2 matches, 4 exceptions); exact generated outputs are checked in under `examples/expected/`. The CI configuration is prepared, but GitHub Actions has not yet run.
+Verified locally on Python 3.12.16: **6/6 tests passed** on 29 December 2026. The example CLI produced the expected six-key report (2 matches, 4 exceptions); exact generated outputs are checked in under `examples/expected/`. [GitHub Actions](https://github.com/akshatsatsangi-hue/erp-wms-reconciliation/actions/runs/52492150532) passed on Python 3.10 and 3.12. A fresh public checkout also reproduced both example reports byte-for-byte.
 
 Tests execute the CLI against the fixture, confirm repeatability, check decimal tolerance and duplicate handling, reject malformed quantities/keys, and check failure behavior.
 
