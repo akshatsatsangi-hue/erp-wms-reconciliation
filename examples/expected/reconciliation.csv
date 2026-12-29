@@ -1,0 +1,7 @@
+warehouse,item,lot,status,erp_qty,wms_qty,delta_wms_minus_erp,erp_rows,wms_rows
+DEMO-A,SKU-001,LOT-01,match,100,100,0,1,1
+DEMO-A,SKU-002,LOT-01,quantity_mismatch,14,12,-2,1,1
+DEMO-A,SKU-003,LOT-02,missing_in_wms,20,,,1,0
+DEMO-A,SKU-004,LOT-01,missing_in_erp,,7,,0,1
+DEMO-B,SKU-005,LOT-03,duplicate_key,,5,,2,1
+DEMO-B,SKU-006,LOT-01,match,0,0,0,1,1
