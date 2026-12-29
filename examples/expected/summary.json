@@ -1,0 +1,13 @@
+{
+  "inventory_keys": 6,
+  "matched": 2,
+  "exceptions": 4,
+  "by_status": {
+    "duplicate_key": 1,
+    "match": 2,
+    "missing_in_erp": 1,
+    "missing_in_wms": 1,
+    "quantity_mismatch": 1
+  },
+  "quantity_tolerance": "0"
+}
